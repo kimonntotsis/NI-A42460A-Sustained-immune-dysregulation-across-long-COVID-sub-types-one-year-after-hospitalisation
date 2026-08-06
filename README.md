@@ -20,6 +20,7 @@ Institute for Lung Health, University of Leicester, United Kingdom
 | `Cardiopulmonary_analysis/cardiopulmonary_analysis_v2.R` | Figure 3 |
 | `Affective_analysis/affective_analysis_v2.R` | Figure 4 |
 | `Internal_validation/internal_validation_analysis_v2.R` | Figure 5 and severity results |
+| `Temporal_changes/temporal_changes_v2.R` | Formal longitudinal status × visit tests for the eight-protein panel |
 | `pca_and_pls_DA/psq_panel_analysis_v2.R` | Supplementary PCA / PLS-DA figures |
 
 ---
